@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filmy Andaaz - Bollywood Dialogue Quiz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Rozha+One&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Base Theming */
+        body {
+            background-color: #1a0505;
+            background-image: 
+                radial-gradient(#4a0000 15%, transparent 16%),
+                radial-gradient(#4a0000 15%, transparent 16%);
+            background-size: 60px 60px;
+            background-position: 0 0, 30px 30px;
+            font-family: 'Poppins', sans-serif;
+            color: #f3e5ab;
+            overflow-x: hidden;
+        }
+
+        .font-filmy { font-family: 'Rozha One', serif; }
+        .font-cinema { font-family: 'Cinzel', serif; }
+
+        /* Custom Animations */
+        @keyframes spotlight {
+            0% { opacity: 0.5; transform: translate(-50%, -50%) scale(0.8); }
+            50% { opacity: 1; transform: translate(-50%, -50%) scale(1.2); }
+            100% { opacity: 0.5; transform: translate(-50%, -50%) scale(0.8); }
+        }
+        .spotlight-glow { animation: spotlight 3s infinite ease-in-out; }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            75% { transform: translateX(5px); }
+        }
+        .animate-shake { animation: shake 0.3s ease-in-out; }
+
+        @keyframes spin-reel {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .reel-spinner {
+            animation: spin-reel 2s linear infinite;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(100vh) rotate(720deg); }
+        }
+        .confetti-piece {
+            position: absolute;
+            animation: fall linear forwards;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cinema-gold': '#bf9b30',
+                        'cinema-gold-light': '#e5c15d',
+                        'cinema-red': '#4a0000',
+                        'cinema-dark': '#1a0505',
+                        'cinema-card': '#2d0a0a',
+                    }
+                }
+            }
+        }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>
